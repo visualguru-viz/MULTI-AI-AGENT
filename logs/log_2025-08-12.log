@@ -1,0 +1,62 @@
+2025-08-12 00:01:57,083 - INFO - starting backend service..
+2025-08-12 00:01:59,091 - INFO - Starting Frontend service
+2025-08-12 00:02:55,035 - INFO - Sending request to backend
+2025-08-12 00:02:55,082 - INFO - Received request for model : llama-3.3-70b-versatile
+2025-08-12 00:02:55,534 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:02:55,535 - ERROR - Backend error
+2025-08-12 00:04:19,781 - INFO - Sending request to backend
+2025-08-12 00:04:19,797 - INFO - Received request for model : llama-3.3-70b-versatile
+2025-08-12 00:04:19,921 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:04:19,923 - ERROR - Backend error
+2025-08-12 00:04:21,904 - INFO - Sending request to backend
+2025-08-12 00:04:21,915 - INFO - Received request for model : llama-3.3-70b-versatile
+2025-08-12 00:04:22,031 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:04:22,033 - ERROR - Backend error
+2025-08-12 00:04:34,113 - INFO - Sending request to backend
+2025-08-12 00:04:34,124 - INFO - Received request for model : llama-3.1-8b-instant
+2025-08-12 00:04:34,262 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:04:34,264 - ERROR - Backend error
+2025-08-12 00:08:45,501 - INFO - starting backend service..
+2025-08-12 00:08:47,505 - INFO - Starting Frontend service
+2025-08-12 00:09:12,520 - INFO - Sending request to backend
+2025-08-12 00:09:12,582 - INFO - Received request for model : llama-3.3-70b-versatile
+2025-08-12 00:09:13,066 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:09:13,069 - ERROR - Backend error
+2025-08-12 00:12:06,765 - INFO - starting backend service..
+2025-08-12 00:12:08,767 - INFO - Starting Frontend service
+2025-08-12 00:12:42,415 - INFO - Sending request to backend
+2025-08-12 00:12:42,453 - INFO - Received request for model : llama3-70b-8192
+2025-08-12 00:12:42,910 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:12:42,912 - ERROR - Backend error
+2025-08-12 00:14:36,615 - INFO - Sending request to backend
+2025-08-12 00:14:36,626 - INFO - Received request for model : llama3-70b-8192
+2025-08-12 00:14:36,779 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:14:36,781 - ERROR - Backend error
+2025-08-12 00:17:14,384 - INFO - starting backend service..
+2025-08-12 00:17:16,389 - INFO - Starting Frontend service
+2025-08-12 00:17:46,871 - INFO - Sending request to backend
+2025-08-12 00:17:46,911 - INFO - Received request for model : llama-3.3-70b-versatile
+2025-08-12 00:17:47,400 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:17:47,402 - ERROR - Backend error
+2025-08-12 00:18:21,772 - INFO - Sending request to backend
+2025-08-12 00:18:21,783 - INFO - Received request for model : llama-3.3-70b-versatile
+2025-08-12 00:18:21,929 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:18:21,931 - ERROR - Backend error
+2025-08-12 00:18:26,580 - INFO - Sending request to backend
+2025-08-12 00:18:26,590 - INFO - Received request for model : llama3-70b-8192
+2025-08-12 00:18:26,712 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:18:26,714 - ERROR - Backend error
+2025-08-12 00:18:28,741 - INFO - Sending request to backend
+2025-08-12 00:18:28,770 - INFO - Received request for model : llama3-70b-8192
+2025-08-12 00:18:28,872 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:18:28,873 - ERROR - Backend error
+2025-08-12 00:22:51,472 - INFO - starting backend service..
+2025-08-12 00:22:53,473 - INFO - Starting Frontend service
+2025-08-12 00:23:12,569 - INFO - Sending request to backend
+2025-08-12 00:23:12,613 - INFO - Received request for model : llama3-70b-8192
+2025-08-12 00:23:12,865 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:23:12,866 - ERROR - Backend error
+2025-08-12 00:23:38,058 - INFO - Sending request to backend
+2025-08-12 00:23:38,077 - INFO - Received request for model : llama3-70b-8192
+2025-08-12 00:23:38,213 - ERROR - Some error ocuured during reponse generation
+2025-08-12 00:23:38,214 - ERROR - Backend error

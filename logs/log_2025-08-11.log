@@ -1,0 +1,41 @@
+2025-08-11 23:41:43,882 - INFO - Starting backend service...
+2025-08-11 23:41:43,882 - ERROR - Failed to start backend service: bufsize must be an integer
+2025-08-11 23:41:48,887 - INFO - Starting frontend service...
+2025-08-11 23:41:51,997 - ERROR - Failed to start frontend service: Command '['streamlit', 'run', 'app/frontend/ui.py']' returned non-zero exit status 2.
+2025-08-11 23:41:51,997 - ERROR - An error occurred: Failed to start frontend | Error: None | File: /Users/mahendravarma/LLMOPS/MULTI-AI AGENT/app/main.py | Line: 27
+Traceback (most recent call last):
+  File "/Users/mahendravarma/LLMOPS/MULTI-AI AGENT/app/main.py", line 27, in run_frontend_app
+    subprocess.run(["streamlit", "run", "app/frontend/ui.py"], check=True)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['streamlit', 'run', 'app/frontend/ui.py']' returned non-zero exit status 2.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/mahendravarma/LLMOPS/MULTI-AI AGENT/app/main.py", line 39, in <module>
+    run_frontend_app()
+  File "/Users/mahendravarma/LLMOPS/MULTI-AI AGENT/app/main.py", line 31, in run_frontend_app
+    raise CustomException("Failed to start frontend") from e
+app.common.custom_exception.CustomException: Failed to start frontend | Error: None | File: /Users/mahendravarma/LLMOPS/MULTI-AI AGENT/app/main.py | Line: 27
+2025-08-11 23:44:26,737 - INFO - Starting backend service...
+2025-08-11 23:44:26,737 - ERROR - Failed to start backend service: bufsize must be an integer
+2025-08-11 23:44:31,742 - INFO - Starting frontend service...
+2025-08-11 23:47:47,770 - INFO - Sending request to API: http://127.0.0.1:9999/chat with payload: {'model_name': 'llama-3.1-8b-instant', 'system_prompt': 'you are a medical agent specialised in cancer.', 'messages': ['can cancer be cured?'], 'allow_search': True}
+2025-08-11 23:47:47,786 - ERROR - An error occurred while processing the request: HTTPConnectionPool(host='127.0.0.1', port=9999): Max retries exceeded with url: /chat (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x110434080>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-08-11 23:50:07,311 - INFO - Sending request to API: http://127.0.0.1:9999/chat with payload: {'model_name': 'llama-3.1-8b-instant', 'system_prompt': 'you are a medical agent specialised in cancer.', 'messages': ['can cancer be cured?'], 'allow_search': True}
+2025-08-11 23:50:07,319 - ERROR - An error occurred while processing the request: HTTPConnectionPool(host='127.0.0.1', port=9999): Max retries exceeded with url: /chat (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1110c54f0>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-08-11 23:51:58,554 - INFO - Sending request to API: http://127.0.0.1:9999/chat with payload: {'model_name': 'llama-3.1-8b-instant', 'system_prompt': 'you are a medical agent specialised in cancer.', 'messages': ['can cancer be cured?'], 'allow_search': True}
+2025-08-11 23:51:58,565 - ERROR - An error occurred while processing the request: HTTPConnectionPool(host='127.0.0.1', port=9999): Max retries exceeded with url: /chat (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1110c76e0>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-08-11 23:53:07,663 - INFO - Sending request to API: http://127.0.0.1:9999/chat with payload: {'model_name': 'llama-3.1-8b-instant', 'system_prompt': 'you are a medical agent specialised in cancer.', 'messages': ['can cancer be cured?'], 'allow_search': True}
+2025-08-11 23:53:07,671 - ERROR - An error occurred while processing the request: HTTPConnectionPool(host='127.0.0.1', port=9999): Max retries exceeded with url: /chat (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1110c7680>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-08-11 23:53:39,990 - INFO - Starting backend service...
+2025-08-11 23:53:44,994 - INFO - Starting frontend service...
+2025-08-11 23:56:08,807 - INFO - Sending request to API: http://127.0.0.1:9999/chat with payload: {'model_name': 'llama-3.1-8b-instant', 'system_prompt': 'you are a medical AI agent specialised in cancer.', 'messages': ['can cancer be cured?'], 'allow_search': True}
+2025-08-11 23:56:08,823 - ERROR - An error occurred while processing the request: HTTPConnectionPool(host='127.0.0.1', port=9999): Max retries exceeded with url: /chat (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x111c8ce90>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-08-11 23:58:38,625 - INFO - starting backend service..
+2025-08-11 23:58:40,628 - INFO - Starting Frontend service
+2025-08-11 23:59:18,074 - INFO - Sending request to API: http://127.0.0.1:9999/chat with payload: {'model_name': 'llama-3.3-70b-versatile', 'system_prompt': 'you are a medical AI agent specialised in cancer', 'messages': ['can cancer be cured?'], 'allow_search': True}
+2025-08-11 23:59:18,133 - INFO - Received chat request: llama-3.3-70b-versatile
+2025-08-11 23:59:18,612 - ERROR - Error processing request: create_react_agent() got unexpected keyword arguments: {'state_modifier': 'you are a medical AI agent specialised in cancer'}
+2025-08-11 23:59:18,615 - ERROR - API request failed with status code 500
